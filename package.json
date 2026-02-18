@@ -27,7 +27,7 @@
   "devDependencies": {
     "@angular-devkit/architect": "^0.1802.10",
     "@angular/build": "^18.2.10",
-    "@angular/cli": "^18.2.10",
+    "@angular/cli": "^21.1.4",
     "@angular/compiler-cli": "^18.2.9",
     "@types/node": "^22.8.4",
     "ts-node": "~10.9.2",
